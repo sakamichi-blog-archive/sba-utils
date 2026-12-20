@@ -494,6 +494,7 @@ const memberList: Member[] = [
   {
     birthdate: "1999-01-06",
     generation: generation3,
+    graduatedAt: "2026-06-30T03:00:00Z",
     name: "梅澤美波",
     nameEnglish: "Minami Umezawa",
     nameKana: "うめざわ みなみ",
@@ -573,6 +574,7 @@ const memberList: Member[] = [
   {
     birthdate: "1995-09-06",
     generation: generation3,
+    graduatedAt: "2026-09-18T03:00:00Z",
     name: "吉田綾乃クリスティー",
     nameEnglish: "Ayanochristie Yoshida",
     nameKana: "よしだ あやのくりすてぃー",
