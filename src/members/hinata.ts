@@ -240,6 +240,7 @@ const memberList: Member[] = [
   {
     birthdate: "2004-02-23",
     generation: generation3,
+    graduatedAt: "2026-09-30T03:00:00Z",
     name: "山口陽世",
     nameEnglish: "Haruyo Yamaguchi",
     nameKana: "やまぐち はるよ",

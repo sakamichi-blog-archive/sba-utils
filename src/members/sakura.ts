@@ -178,6 +178,7 @@ const memberList: Member[] = [
   {
     birthdate: "2002-03-23",
     generation: generation2,
+    graduatedAt: "2026-06-30T03:00:00Z",
     name: "武元唯衣",
     nameEnglish: "Yui Takemoto",
     nameKana: "たけもと ゆい",
@@ -205,6 +206,7 @@ const memberList: Member[] = [
   {
     birthdate: "2002-01-12",
     generation: generation2,
+    graduatedAt: "2026-10-31T03:00:00Z",
     name: "増本綺良",
     nameEnglish: "Kira Masumoto",
     nameKana: "ますもと きら",
@@ -214,6 +216,7 @@ const memberList: Member[] = [
   {
     birthdate: "1999-10-13",
     generation: generation2,
+    graduatedAt: "2027-01-06T03:00:00Z",
     name: "松田里奈",
     nameEnglish: "Rina Matsuda",
     nameKana: "まつだ りな",
