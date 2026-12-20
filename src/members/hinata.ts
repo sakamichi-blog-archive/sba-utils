@@ -231,6 +231,7 @@ const memberList: Member[] = [
   {
     birthdate: "2004-02-23",
     generation: generation3,
+    graduatedAt: "2027-01-31T03:00:00Z",
     name: "森本茉莉",
     nameEnglish: "Marie Morimoto",
     nameKana: "もりもと まりぃ",
