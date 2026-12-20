@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.12.0](https://github.com/sakamichi-blog-archive/sba-utils/compare/utils-v0.11.0...utils-v0.12.0) (2026-12-20)
+
+
+### Features
+
+* Update graduatedAt for 6 members ([#176](https://github.com/sakamichi-blog-archive/sba-utils/issues/176)) ([136bab2](https://github.com/sakamichi-blog-archive/sba-utils/commit/136bab22007714e7d8fbf494e353afad76140a4a))
+* Update graduatedAt for Marie Morimoto ([#180](https://github.com/sakamichi-blog-archive/sba-utils/issues/180)) ([e0a4999](https://github.com/sakamichi-blog-archive/sba-utils/commit/e0a4999a2493561612564ad003344e590a2b95ef))
+
 ## [0.11.0](https://github.com/sakamichi-blog-archive/sba-utils/compare/utils-v0.10.0...utils-v0.11.0) (2026-11-20)
 
 
