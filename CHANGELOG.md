@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.12.1](https://github.com/sakamichi-blog-archive/sba-utils/compare/utils-v0.12.0...utils-v0.12.1) (2026-12-30)
+
+
+### Dependencies
+
+* Bump ws from 8.21.3 to 8.23.4 ([#190](https://github.com/sakamichi-blog-archive/sba-utils/issues/190)) ([4dfc9fe](https://github.com/sakamichi-blog-archive/sba-utils/commit/4dfc9feff2990845b85554622b0dda6fcc804f28))
+
 ## [0.12.0](https://github.com/sakamichi-blog-archive/sba-utils/compare/utils-v0.11.0...utils-v0.12.0) (2026-12-20)
 
 
